@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "grade-agent": "./agent_workflow/graph5_tool_agent.py:graph"
+  },
+  "env": ".env"
+}
